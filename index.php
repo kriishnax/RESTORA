@@ -83,7 +83,7 @@ $isLoggedIn = isset($_SESSION['user_id']);
                         </span>
 
                         <h1 class="hero-title">
-                            Run Your Restaurant Floor & Kitchen Without the Chaos
+                            Run Your Restaurant Without the Chaos
                         </h1>
 
                         <p class="hero-text mx-auto">
@@ -99,17 +99,17 @@ $isLoggedIn = isset($_SESSION['user_id']);
                             <?php else: ?>
                                 <a href="admin/auth/login.php" class="btn-restora">
                                     <i class="bi bi-box-arrow-in-right me-2"></i>
-                                    Admin & Staff Login
+                                    Login
                                 </a>
                             <?php endif; ?>
-                            <a href="#workflow" class="btn-restora-outline">
+                            <!-- <a href="#workflow" class="btn-restora-outline">
                                 <i class="bi bi-diagram-3 me-2"></i>
                                 See Workflow
-                            </a>
+                            </a> -->
                         </div>
 
                         <!-- Quick Highlights Strip -->
-                        <div class="hero-metrics pt-4 mt-2">
+                        <!-- <div class="hero-metrics pt-4 mt-2">
                             <div class="row g-3 justify-content-center">
                                 <div class="col-4 col-sm-3">
                                     <div class="metric-value">Live</div>
@@ -124,7 +124,7 @@ $isLoggedIn = isset($_SESSION['user_id']);
                                     <div class="metric-label">Admin & Staff</div>
                                 </div>
                             </div>
-                        </div>
+                        </div> -->
 
                     </div>
                 </div>
