@@ -139,7 +139,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     name="name"
                     class="form-control"
                     placeholder="Enter full name"
-                    value="<?= htmlspecialchars($_POST['name'] ?? '') ?>"
+                    
                     required
                 >
             </div>
@@ -152,7 +152,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                     name="username"
                     class="form-control"
                     placeholder="Choose a username"
-                    value="<?= htmlspecialchars($_POST['username'] ?? '') ?>"
+                   
                     required
                 >
             </div>

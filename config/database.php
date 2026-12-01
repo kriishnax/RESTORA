@@ -5,13 +5,16 @@ $host = "localhost";
 $username = "root";
 $password = "";
 $database = "restora_db";
+$port=3306;
 
 // Create database connection
 $conn = new mysqli(
     $host,
     $username,
     $password,
-    $database
+    $database,
+    $port
+
 );
 
 // Check connection

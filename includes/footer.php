@@ -5,6 +5,29 @@
 
 <!-- Admin JS -->
 <script src="../../assets/js/admin.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
+    const menuToggle = document.getElementById("menuToggle");
+    const sidebar = document.getElementById("sidebar");
+
+    if (menuToggle && sidebar) {
+        menuToggle.addEventListener("click", function () {
+            sidebar.classList.toggle("show");
+        });
+
+        // Hide sidebar when clicking outside it
+        document.addEventListener("click", function (event) {
+            if (
+                !sidebar.contains(event.target) &&
+                !menuToggle.contains(event.target)
+            ) {
+                sidebar.classList.remove("show");
+            }
+        });
+    }
+
+});
+</script>
 </body>
 </html>

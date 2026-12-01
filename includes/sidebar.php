@@ -25,7 +25,7 @@ $userRole = $_SESSION['user_role'] ?? 'Staff';
     </a>
 
     <a href="../menu/index.php" class="<?= str_contains($currentPath, '/menu/') ? 'active' : '' ?>">
-        <i class="bi bi-egg-fried"></i>
+        <i class="bi bi-fork-knife"></i>
         Menu Management
     </a>
 
@@ -45,11 +45,7 @@ $userRole = $_SESSION['user_role'] ?? 'Staff';
         <i class="bi bi-credit-card"></i>
         Billing
     </a>
-<!-- 
-    <a href="../reports/index.php" class="<?= str_contains($currentPath, '/reports/') ? 'active' : '' ?>">
-        <i class="bi bi-bar-chart"></i>
-        Reports
-    </a> -->
+
 
     <div class="sidebar-section">Account</div>
 
