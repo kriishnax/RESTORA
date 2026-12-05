@@ -11,7 +11,7 @@ if ($orderId <= 0) {
 
 $err = "";
 
-// Handle payment collection
+
 if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['collect_payment'])) {
     $method = $_POST['payment_method'] ?? '';
 
@@ -51,7 +51,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['collect_payment'])) {
     }
 }
 
-// Fetch order details
 $stmt = $conn->prepare("SELECT o.*, rt.table_number, u.name AS staff_name
                         FROM orders o
                         INNER JOIN restaurant_tables rt ON o.table_id = rt.id
@@ -153,7 +152,7 @@ include_once "../../includes/navbar.php";
         </div>
     </div>
 
-    <!-- Payment Settlement -->
+    <!-- Payment  -->
     <div class="col-lg-5">
         <div class="content-card">
             <h5><i class="bi bi-wallet2 me-2"></i>Payment Settlement</h5>
